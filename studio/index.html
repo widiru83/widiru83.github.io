@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project Desk | Widiru Studio</title>
+<meta name="description" content="Kelola jadwal, risiko, dan biaya proyek dengan Project Desk dari Widiru Studio. Coba langsung di browser atau pilih versi desktop gratis.">
+<link rel="canonical" href="https://widiru83.github.io/studio/">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-18KECCD1C2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-18KECCD1C2');
+  </script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#071428;color:#f5f9ff;font:16px/1.55 system-ui,sans-serif;--mint:#32edd6;--rule:#263e59}
+main,header,footer{width:min(1160px,90%);margin:auto}
+header,footer,.row,nav,.brand{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+header,footer{padding:24px 0;border-bottom:1px solid var(--rule)}
+.brand{font-size:19px;font-weight:750;letter-spacing:-.6px;gap:10px}
+a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}a:focus-visible,button:focus-visible{outline:3px solid white;outline-offset:3px}
+nav,footer{font-size:14px;color:#c3d6eb}nav{gap:28px}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:5%;align-items:center;padding:clamp(54px,8vw,110px) 0}
+small{font:bold 12px monospace;letter-spacing:1.6px;color:var(--mint)}
+h1,h2,h3{line-height:1.09;letter-spacing:-.05em;margin:20px 0}
+h1{font-size:clamp(46px,5.5vw,80px)}h2{font-size:clamp(30px,3vw,44px)}h3{font-size:23px}
+p{color:#bfd0e5;max-width:55ch} .intro{font-size:18px}
+.cta{display:inline-block;background:var(--mint);padding:14px 20px;border-radius:9px;color:#072239;font-weight:750;margin:12px 0}
+.secondary{display:inline-block;margin:12px 15px;color:#d6eaff;text-decoration:underline;text-underline-offset:5px}
+.panel{background:linear-gradient(125deg,#112d49,#0b1e35);border:1px solid #2c536e;border-radius:20px;padding:clamp(16px,2.4vw,30px);box-shadow:0 28px 90px #0083ad1c;font-size:14px}
+.panel h3{margin:9px 0 20px}.panel p{margin-bottom:0;font-size:14px}
+button{cursor:pointer;color:#c0d0e7;background:transparent;font:inherit;padding:7px 14px;border:0;border-radius:7px}
+button[aria-pressed=true]{background:#204663;color:var(--mint)}
+.chart{margin:20px 0;border-block:1px solid var(--rule);padding:12px 0}
+.line{display:grid;grid-template-columns:30% 70%;align-items:center;min-height:42px}
+.track{height:100%;display:grid;grid-template-columns:repeat(5,1fr);align-items:center;background:repeating-linear-gradient(90deg,#36516a77 0 1px,transparent 1px 20%);text-align:center;color:#bbd2e9;font-size:12px}
+i{height:13px;border-radius:8px;background:var(--mint);margin:0 5px}
+.risk{padding:12px 0;border-top:1px solid var(--rule)}
+section+section,footer{border-top:1px solid var(--rule);padding:40px 0}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:5%}
+.cols a,footer a{color:var(--mint)}
+@media(max-width:900px){.hero,.cols{grid-template-columns:1fr;gap:32px}.hero{padding:40px 0}.secondary{margin-left:0;display:block}nav{gap:12px}.panel{font-size:13px}}
+@media(max-width:540px){nav a:first-child{display:none}header{padding:18px 0}.brand{font-size:17px}.hero{padding-top:32px}h1{font-size:clamp(38px,11vw,54px)}.intro{font-size:16px}}
+</style></head>
+<body>
+<header><a class="brand" href="/studio/"><svg width="42" height="30" viewBox="0 0 84 50" aria-hidden="true"><path fill="#087bff" d="M34 2h15l18 46H52z"/><path fill="#19eddd" d="M0 2h15l10 26 10-26h15L32 48H18zM52 48 69 2h15L67 48z"/></svg>Widiru Studio</a>
+<nav><a href="#pilih">Pilihan versi</a><a href="/">Profil Widi ↗</a></nav></header>
+<main>
+<section class="hero"><div>
+<small>PROJECT DESK</small>
+<h1>Dari rencana<br>hingga rilis.</h1>
+<p class="intro">Pantau jadwal, risiko, dan biaya proyek dalam satu ruang kerja. Lihat tugas yang perlu ditangani hari ini agar tim siap saat tenggat tiba.</p>
+<a class="cta" href="/project-desk-web/" data-event="try_web_app" data-position="studio_hero">Coba Project Desk gratis →</a>
+<a class="secondary" href="#pilih">Pilih versi</a>
+</div>
+<div class="panel">
+<small>SIMULASI PROYEK</small><h3>Peluncuran toko online</h3>
+<div role="group" aria-label="Tampilan simulasi"><button aria-pressed="true" aria-controls="jadwal">Jadwal</button><button aria-pressed="false" aria-controls="risiko">Risiko</button></div>
+<div id="jadwal">
+<div class="chart">
+<div class="line">Tugas<div class="track"><span>Sen</span><span>Sel</span><span>Rab</span><span>Kam</span><span>Jum</span></div></div>
+<div class="line">Katalog<div class="track" role="img" aria-label="Senin–Selasa"><i style="grid-column:1/span 2;background:var(--mint)"></i></div></div><div class="line">Pembayaran<div class="track" role="img" aria-label="Selasa–Rabu"><i style="grid-column:2/span 2;background:#409aff"></i></div></div><div class="line">Uji belanja<div class="track" role="img" aria-label="Rabu–Kamis"><i style="grid-column:3/span 2;background:var(--mint)"></i></div></div><div class="line">Rilis<div class="track" role="img" aria-label="Jumat"><i style="grid-column:5/span 1;background:#409aff"></i></div></div>
+</div><p>Uji belanja dimulai Rabu. Apa yang terjadi jika pembayaran belum siap? Buka Risiko.</p></div>
+<div id="risiko" hidden><h3>Rilis Jumat terancam</h3><div class="risk">Pemicu<p>Transaksi uji pertama belum berhasil pada Rabu siang.</p></div><div class="risk">Tindakan<p>Tim teknis memeriksa integrasi pembayaran. Tim penguji mencoba ulang Kamis pagi.</p></div><div class="risk">Keputusan<p>Jika transaksi masih gagal Kamis siang, pemilik toko menunda rilis.</p></div></div>
+</div></section>
+<section id="pilih"><small>MULAI DI SINI</small><h2>Pilih cara kerja Anda</h2><div class="cols">
+<article><h3>Web</h3><p>Langsung buka di browser. Data proyek tersimpan di profil browser ini. Unduh cadangan sebelum berganti perangkat atau menghapus data situs.</p><a href="/project-desk-web/" data-event="try_web_app">Buka versi web →</a></article>
+<article><h3>Desktop</h3><p>Kelola proyek secara lokal di komputer Anda. Pilih paket Windows, macOS, atau Linux di halaman unduhan.</p><a href="/project-desk-/" data-event="desktop_page_click">Lihat unduhan →</a></article>
+<article><h3>Ekstensi Chrome</h3><p>Untuk pengguna Chrome di komputer. Periksa informasi versi dan izin yang diminta sebelum memasang.</p><a href="https://chromewebstore.google.com/detail/fjcpjpepgojokomlmgfnakkgmkmibclp" data-event="install_extension_click">Chrome Web Store ↗</a></article>
+</div></section></main>
+<footer><span>Widiru Studio · Dikembangkan oleh Widi Raspito Utomo</span><a href="https://www.facebook.com/101362671987902">Catatan Proyek di Facebook ↗</a></footer>
+<script>
+const switches=document.querySelectorAll('button[aria-controls]');
+switches.forEach(b=>b.onclick=()=>switches.forEach(t=>{
+  t.setAttribute('aria-pressed',String(t===b));
+  document.getElementById(t.getAttribute('aria-controls')).hidden=t!==b;
+}));
+if(typeof gtag==='function')gtag('event','project_desk_view');
+</script>
+<script>
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-event]');
+  if (a && typeof gtag === 'function') gtag('event', a.dataset.event, {placement: a.dataset.position || location.pathname});
+});
+</script>
+</body></html>
