@@ -452,6 +452,7 @@
       <a href="#pengalaman">Pengalaman</a>
       <a href="#fokus">Cara kerja</a>
       <a href="#karya">Karya</a>
+      <a href="/studio/">Widiru Studio</a>
       <a href="#kontak">Kontak</a>
     </nav>
 
@@ -504,7 +505,7 @@
 
       <div class="actions">
         <a class="primary" href="#pengalaman">Kenali pengalaman saya</a>
-        <a href="#karya">Lihat karya saya →</a>
+        <a href="/project-desk-web/" data-event="try_web_app" data-position="hero">Coba Project Desk gratis →</a>
       </div>
     </section>
 
@@ -650,7 +651,7 @@
       <div class="works">
         <article class="work">
           <span class="kind">Desktop, Chrome Extension &amp; Web · Widiru Studio</span>
-          <h3 lang="en">Project Desk v1.3.3</h3>
+          <h3 lang="en">Project Desk</h3>
           <p>
             Berangkat dari kebutuhan mengelola jadwal, risiko, dan biaya
             proyek dalam satu tempat — 100% gratis dan full fitur tanpa versi
@@ -659,11 +660,11 @@
             Auto-Backup, Restore lokal, dan Jira Cloud Auto-Sync.
           </p>
           <p>
-            <a href="https://widiru83.github.io/project-desk-/">Unduh Desktop v1.3.3 →</a>
+            <a data-event="desktop_page_click" href="https://widiru83.github.io/project-desk-/">Versi desktop →</a>
             &nbsp;·&nbsp;
-            <a href="https://widiru83.github.io/project-desk-web/">Project Desk Web Edition →</a>
+            <a data-event="try_web_app" href="https://widiru83.github.io/project-desk-web/">Project Desk Web Edition →</a>
             &nbsp;·&nbsp;
-            <a href="https://chromewebstore.google.com/detail/fjcpjpepgojokomlmgfnakkgmkmibclp" target="_blank" rel="noopener">Chrome Extension →</a>
+            <a data-event="install_extension_click" href="https://chromewebstore.google.com/detail/fjcpjpepgojokomlmgfnakkgmkmibclp" target="_blank" rel="noopener">Chrome Extension →</a>
           </p>
         </article>
 
@@ -800,5 +801,11 @@
       picker.hidden = false;
     })();
   </script>
+<script>
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-event]');
+  if (a && typeof gtag === 'function') gtag('event', a.dataset.event, {placement: a.dataset.position || location.pathname});
+});
+</script>
 </body>
 </html>
