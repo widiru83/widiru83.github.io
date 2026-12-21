@@ -1,811 +1,187 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
-
-  <!-- Google Analytics: WidiRU Portfolio -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-18KECCD1C2"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-18KECCD1C2');
-  </script>
-
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light dark" />
-
-  <title>Widi Raspito Utomo — Senior Project Manager, PMP®</title>
-
-  <meta
-    name="description"
-    content="Widi Raspito Utomo, Senior Project Manager, PMP®. Berpengalaman sejak 2007 dalam pengembangan perangkat lunak, kepemimpinan proyek, dan tata kelola teknologi lintas sektor."
-  />
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Widiru Studio — Independent Software &amp; Knowledge Tools</title>
+  <meta name="description" content="Independent software and knowledge tools for strategy, execution, and mastery: Project Desk, Competency Desk, Business Desk, and practical publications by Widiru Studio." />
   <link rel="canonical" href="https://widiru83.github.io/" />
-
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    sizes="any"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='1' y='1' width='62' height='62' rx='14' fill='%23171717' stroke='%23525252' stroke-width='2'/%3E%3Cpath d='M10 19 L17 44 L26 26 L35 44 L43 19' fill='none' stroke='%23ff812e' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='51' cy='43' r='4' fill='%23ffffff'/%3E%3C/svg%3E"
-  />
-
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <meta property="og:type" content="website" />
-  <meta property="og:locale" content="id_ID" />
-  <meta property="og:site_name" content="WidiRU." />
-  <meta
-    property="og:title"
-    content="Widi Raspito Utomo — Proyek, Teknologi, dan Catatan Lapangan"
-  />
-  <meta
-    property="og:description"
-    content="Dari menulis kode hingga memimpin proyek teknologi. Pengalaman, karya, dan catatan tentang membawa rencana menjadi layanan yang dipakai."
-  />
   <meta property="og:url" content="https://widiru83.github.io/" />
-  <meta
-    property="og:image"
-    content="https://widiru83.github.io/widiru-share.png"
-  />
-  <meta property="og:image:type" content="image/png" />
-  <meta property="og:image:width" content="1200" />
-  <meta property="og:image:height" content="630" />
-  <meta
-    property="og:image:alt"
-    content="Widi Raspito Utomo, Senior Project Manager, PMP®. Saya mengurus proyek, bikin aplikasi, dan menulis."
-  />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta
-    name="twitter:title"
-    content="Widi Raspito Utomo — Senior Project Manager, PMP®"
-  />
-  <meta
-    name="twitter:description"
-    content="Dari menulis kode hingga memimpin proyek teknologi. Pengalaman, karya, dan catatan dari lapangan."
-  />
-  <meta
-    name="twitter:image"
-    content="https://widiru83.github.io/widiru-share.png"
-  />
-  <meta
-    name="twitter:image:alt"
-    content="Widi Raspito Utomo. Saya mengurus proyek, bikin aplikasi, dan menulis."
-  />
-
-  <script>
-    try {
-      const savedTheme = localStorage.getItem("widiru-theme");
-
-      if (savedTheme === "black" || savedTheme === "white") {
-        document.documentElement.dataset.theme = savedTheme;
-      }
-    } catch {
-      // Gunakan tema perangkat jika penyimpanan browser dibatasi.
-    }
-  </script>
-
-  <style>
-    :root {
-      color-scheme: light;
-      --bg: #ffffff;
-      --surface: #f6f6f5;
-      --ink: #191919;
-      --muted: #565656;
-      --line: #d9d9d6;
-      --accent: #ad4000;
-      --orange: #ff812e;
-      --on-orange: #19120d;
-      --display: Georgia, "Times New Roman", serif;
-      --body: system-ui, -apple-system, "Segoe UI", sans-serif;
-      --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
-    }
-
-    :root[data-theme="black"] {
-      color-scheme: dark;
-      --bg: #101010;
-      --surface: #1a1a1a;
-      --ink: #f4f3f0;
-      --muted: #b9b8b5;
-      --line: #393939;
-      --accent: #ff9854;
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme]) {
-        color-scheme: dark;
-        --bg: #101010;
-        --surface: #1a1a1a;
-        --ink: #f4f3f0;
-        --muted: #b9b8b5;
-        --line: #393939;
-        --accent: #ff9854;
-      }
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font: 1rem/1.75 var(--body);
-      -webkit-font-smoothing: antialiased;
-    }
-
-    h1, h2, h3, p, dl, dd {
-      margin: 0;
-    }
-
-    a {
-      color: inherit;
-      text-underline-offset: 0.24em;
-    }
-
-    a:hover {
-      color: var(--accent);
-    }
-
-    :focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 4px;
-    }
-
-    [hidden] {
-      display: none !important;
-    }
-
-    .wrap {
-      width: min(68rem, calc(100% - 2.5rem));
-      margin-inline: auto;
-    }
-
-    .skip {
-      position: absolute;
-      top: 0.75rem;
-      left: 0.75rem;
-      z-index: 2;
-      transform: translateY(-180%);
-      padding: 0.5rem 1rem;
-      background: var(--bg);
-      color: var(--ink);
-    }
-
-    .skip:focus {
-      transform: none;
-    }
-
-    .topbar,
-    .navigation,
-    .actions,
-    .social,
-    .footer-row {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    .topbar {
-      gap: 0.8rem 1.75rem;
-      padding-block: 1.1rem;
-      border-bottom: 1px solid var(--line);
-    }
-
-    .brand {
-      margin-right: auto;
-      color: var(--ink);
-      font-size: 1.55rem;
-      font-weight: 780;
-      line-height: 1;
-      letter-spacing: -0.08em;
-      text-decoration: none;
-    }
-
-    .brand span {
-      color: var(--accent);
-    }
-
-    .navigation,
-    .social {
-      gap: 0.3rem 1.15rem;
-    }
-
-    .navigation a,
-    .social a {
-      display: inline-block;
-      padding-block: 0.4rem;
-      font-size: 0.91rem;
-    }
-
-    .navigation a {
-      color: var(--muted);
-      text-decoration: none;
-    }
-
-    .navigation a:hover {
-      color: var(--ink);
-      text-decoration: underline;
-      text-decoration-color: var(--accent);
-    }
-
-    .theme-picker {
-      display: inline-flex;
-      gap: 0.2rem;
-      padding: 0.2rem;
-      border: 1px solid var(--line);
-      border-radius: 99px;
-      background: var(--surface);
-    }
-
-    .theme-option {
-      min-height: 2.25rem;
-      min-width: 4rem;
-      padding: 0.3rem 0.8rem;
-      border: 0;
-      border-radius: 99px;
-      background: transparent;
-      color: var(--muted);
-      font: 650 0.82rem/1 var(--body);
-      cursor: pointer;
-    }
-
-    .theme-option[aria-pressed="true"] {
-      background: var(--orange);
-      color: var(--on-orange);
-    }
-
-    .hero {
-      padding-block: clamp(3.5rem, 8vw, 6.5rem);
-      border-bottom: 1px solid var(--line);
-    }
-
-    .byline,
-    .kind {
-      color: var(--accent);
-      font: 650 0.8rem/1.6 var(--mono);
-    }
-
-    h1, h2, h3 {
-      font-family: var(--display);
-      font-weight: 400;
-      text-wrap: balance;
-    }
-
-    h1 {
-      max-width: 20ch;
-      margin: 0.85rem 0 1.4rem;
-      font-size: clamp(2.7rem, 6.5vw, 5.2rem);
-      line-height: 1.06;
-      letter-spacing: -0.055em;
-    }
-
-    .intro {
-      max-width: 66ch;
-      color: var(--muted);
-      font-size: clamp(1rem, 1.6vw, 1.15rem);
-    }
-
-    .intro + .intro {
-      margin-top: 0.9rem;
-    }
-
-    .actions {
-      gap: 0.75rem 1.4rem;
-      margin-top: 1.65rem;
-    }
-
-    .actions a,
-    .work a {
-      font-weight: 650;
-    }
-
-    .primary {
-      display: inline-block;
-      padding: 0.6rem 1.05rem;
-      border-radius: 0.35rem;
-      background: var(--orange);
-      color: var(--on-orange);
-      text-decoration: none;
-    }
-
-    .primary:hover {
-      color: var(--on-orange);
-      text-decoration: underline;
-    }
-
-    .section {
-      display: grid;
-      grid-template-columns: minmax(10rem, 1fr) minmax(0, 2.3fr);
-      gap: 1.4rem 3rem;
-      padding-block: clamp(2.5rem, 5.5vw, 4.75rem);
-      border-bottom: 1px solid var(--line);
-      scroll-margin-top: 1rem;
-    }
-
-    h2 {
-      font-size: clamp(1.8rem, 3.2vw, 2.55rem);
-      line-height: 1.15;
-      letter-spacing: -0.04em;
-    }
-
-    h3 {
-      margin-bottom: 0.55rem;
-      font-size: 1.45rem;
-      line-height: 1.3;
-      letter-spacing: -0.025em;
-    }
-
-    .section-note {
-      max-width: 25ch;
-      margin-top: 0.85rem;
-      color: var(--muted);
-      font-size: 0.92rem;
-    }
-
-    .entry + .entry {
-      margin-top: 1.5rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--line);
-    }
-
-    .entry p,
-    .work p,
-    .contact-copy,
-    dd {
-      color: var(--muted);
-    }
-
-    .kind {
-      display: block;
-      margin-bottom: 0.55rem;
-    }
-
-    .current-role {
-      padding-left: 1.2rem;
-      border-left: 3px solid var(--orange);
-    }
-
-    .works,
-    .skills {
-      display: grid;
-      gap: 1rem;
-    }
-
-    .work {
-      padding: clamp(1.2rem, 3vw, 1.85rem);
-      border: 1px solid var(--line);
-      border-inline-start: 3px solid var(--orange);
-      border-radius: 0.35rem;
-      background: var(--surface);
-    }
-
-    .work h3 {
-      font-size: 1.85rem;
-    }
-
-    .work a {
-      display: inline-block;
-      margin-top: 0.9rem;
-      color: var(--accent);
-    }
-
-    dt {
-      margin-bottom: 0.15rem;
-      font-weight: 650;
-    }
-
-    .social {
-      margin-top: 0.75rem;
-      color: var(--accent);
-    }
-
-    .footer-row {
-      justify-content: space-between;
-      gap: 0.6rem 1rem;
-      padding-block: 1.5rem;
-      color: var(--muted);
-      font-size: 0.85rem;
-    }
-
-    @media (max-width: 760px) {
-      .topbar {
-        display: grid;
-        grid-template-columns: 1fr auto;
-        gap: 0.55rem 1rem;
-      }
-
-      .brand {
-        grid-area: 1 / 1;
-      }
-
-      .theme-picker {
-        grid-area: 1 / 2;
-        justify-self: end;
-      }
-
-      .navigation {
-        grid-area: 2 / 1 / 3 / -1;
-      }
-
-      .section {
-        grid-template-columns: 1fr;
-      }
-
-      .section-note {
-        max-width: 55ch;
-      }
-    }
-  </style>
+  <meta property="og:title" content="Widiru Studio — Independent Software &amp; Knowledge Tools" />
+  <meta property="og:description" content="Local-first, practical, zero-bloat tools for strategy, execution, and mastery: Project Desk, Competency Desk, and Business Desk." />
+  <link rel="stylesheet" href="./assets/studio.css" />
 </head>
-
-<body id="atas">
-  <a class="skip" href="#utama">Langsung ke isi</a>
-
-  <header class="wrap topbar">
-    <a class="brand" href="#atas" aria-label="WidiRU, kembali ke atas">
-      WidiRU<span>.</span>
-    </a>
-
-    <nav class="navigation" aria-label="Navigasi utama">
-      <a href="#pengalaman">Pengalaman</a>
-      <a href="#fokus">Cara kerja</a>
-      <a href="#karya">Karya</a>
-      <a href="/project-desk-web/landing.html">Widiru Studio</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-
-    <div
-      class="theme-picker"
-      role="group"
-      aria-label="Pilih tema tampilan"
-      hidden
-    >
-      <button
-        class="theme-option"
-        type="button"
-        data-choice="black"
-        aria-pressed="false"
-      >Black</button>
-
-      <button
-        class="theme-option"
-        type="button"
-        data-choice="white"
-        aria-pressed="false"
-      >White</button>
+<body>
+  <header class="ws-header">
+    <div class="ws-header-inner">
+      <a href="https://widiru83.github.io/" class="ws-brand" aria-current="page">
+        <img src="./assets/favicon.svg" alt="Widiru Studio logo" />
+        <span>Widiru Studio</span>
+      </a>
+      <nav class="ws-nav" aria-label="Widiru Studio navigation">
+        <a href="#products">Products</a>
+        <a href="https://widiru83.github.io/project-desk-web/landing.html">Project Desk</a>
+        <a href="https://widiru83.github.io/competency-desk/">Competency Desk</a>
+        <a href="#business-desk">Business Desk</a>
+        <a href="#publications">Publications</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="ws-header-actions">
+        <a href="mailto:widi.raspito@outlook.com?subject=Widiru%20Studio%20Inquiry" class="btn btn-primary btn-sm">Contact</a>
+      </div>
+      <details class="ws-mobile-menu">
+        <summary aria-label="Toggle navigation menu">Menu</summary>
+        <div class="ws-drawer">
+          <a href="https://widiru83.github.io/" aria-current="page">Studio Hub</a>
+          <a href="#products">Products</a>
+          <a href="https://widiru83.github.io/project-desk-web/landing.html">Project Desk</a>
+          <a href="https://widiru83.github.io/competency-desk/">Competency Desk</a>
+          <a href="#business-desk">Business Desk</a>
+          <a href="#publications">Publications</a>
+          <a href="#about">About</a>
+          <a href="mailto:widi.raspito@outlook.com?subject=Widiru%20Studio%20Inquiry">Contact</a>
+        </div>
+      </details>
     </div>
   </header>
 
-  <main class="wrap" id="utama">
-    <section class="hero" aria-labelledby="judul-utama">
-      <p class="byline">
-        Widi Raspito Utomo · Senior Project Manager, PMP®
+  <main class="container">
+    <section class="hero">
+      <span class="hero-kicker">Widiru Studio · Independent Software &amp; Publications</span>
+      <h1>Independent Software &amp; Knowledge Tools for Strategy, Execution, and Mastery.</h1>
+      <p>
+        Practical, local-first, zero-bloat workbenches built for professionals and teams—designed to help you plan clearly, build capability, and operate with ownership of your data.
       </p>
+      <div class="hero-cta">
+        <a href="#products" class="btn btn-primary">Explore Products</a>
+        <a href="#about" class="btn btn-outline">About Widiru Studio</a>
+      </div>
+    </section>
 
-      <h1 id="judul-utama">
-        Dari menulis kode hingga memimpin proyek teknologi.
-      </h1>
+    <section id="products" class="section">
+      <h2 class="section-title">Software Products</h2>
+      <p class="section-sub">Three focused workspaces across delivery, capability building, and business operations—each presented with honest release status.</p>
 
-      <p class="intro">
-        Saya Widi. Sejak 2007, perjalanan saya bergerak dari pengembangan
-        perangkat lunak ke kepemimpinan tim dan tata kelola proyek.
-        Saya pernah menangani kebutuhan perbankan, layanan keuangan,
-        telekomunikasi, logistik, hingga layanan publik berskala nasional.
+      <div class="grid-3">
+        <!-- Card 1: Project Desk -->
+        <article class="card" id="project-desk">
+          <span class="pill pill-eval">Public Evaluation</span>
+          <h3>Project Desk</h3>
+          <div class="card-tagline">One Core. Multiple Editions.</div>
+          <p>An integrated management workspace unifying six perspectives—Executive, PMO, Agile, Product, Operations, and Resource—over a single canonical core.</p>
+          <ul>
+            <li>Six management perspectives with WBS, CPM Gantt, S-Curve EVM, Scrum, and Operational BPM.</li>
+            <li>Always Free local-first offline PWA with AES-256-GCM encrypted backups.</li>
+            <li>Free self-hosted Enterprise Go evaluation (Docker + PostgreSQL 17).</li>
+          </ul>
+          <div class="card-actions">
+            <a href="https://widiru83.github.io/project-desk-web/landing.html" class="btn btn-primary btn-sm">Product Details</a>
+            <a href="https://widiru83.github.io/project-desk-web/" class="btn btn-outline btn-sm">Open Web App</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Competency Desk -->
+        <article class="card" id="competency-desk">
+          <span class="pill pill-live">Live PWA</span>
+          <h3>Competency Desk</h3>
+          <div class="card-tagline">Learn. Practice. Master.</div>
+          <p>An independent, offline-first learning and assessment platform for professional certifications, academic growth, and cross-domain competency mastery.</p>
+          <ul>
+            <li>200 ready-to-download structured learning and practice packs.</li>
+            <li>Study mode, exam practice, and personal knowledge library.</li>
+            <li>Competency Matrix &amp; Career Roadmap from Foundation to Executive tiers.</li>
+          </ul>
+          <div class="card-actions">
+            <a href="https://widiru83.github.io/competency-desk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Competency Desk</a>
+            <a href="https://widiru83.github.io/competency-desk/#/downloads" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">200 Learning Packs</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Business Desk -->
+        <article class="card" id="business-desk">
+          <span class="pill pill-soon">Coming Soon</span>
+          <h3>Business Desk</h3>
+          <div class="card-tagline">Practical Business Operations Workbench.</div>
+          <p>A dedicated workbench for structured business operations and management workflows, built with the same local-first clarity and data ownership.</p>
+          <ul>
+            <li>Local-first personal edition direction with zero mandatory cloud lock-in.</li>
+            <li>Structured operational workflows and practical management visibility.</li>
+            <li>Self-hosted enterprise governance track in release preparation.</li>
+          </ul>
+          <div class="card-actions">
+            <a href="mailto:widi.raspito@outlook.com?subject=Business%20Desk%20Inquiry" class="btn btn-outline btn-sm">Learn More / Inquiry</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section">
+      <h2 class="section-title">Publications &amp; Resources</h2>
+      <p class="section-sub">Practical guides and technical product documentation published alongside our software workbenches.</p>
+      <div class="grid-2">
+        <article class="pub-card">
+          <div>
+            <span class="pill pill-soon" style="margin-bottom:10px;">First Edition · 2026</span>
+            <h3>The Delegation Playbook</h3>
+            <p style="margin-top:6px;">A 40-page practical guide featuring 30 conversation scripts and 6 structured worksheets aligned with PMBOK 6th, 7th &amp; 8th Edition principles.</p>
+          </div>
+          <div>
+            <a href="mailto:widi.raspito@outlook.com?subject=The%20Delegation%20Playbook%20Inquiry" class="btn btn-outline btn-sm">Inquiry</a>
+          </div>
+        </article>
+
+        <article class="pub-card">
+          <div>
+            <span class="pill pill-eval" style="margin-bottom:10px;">Flagship PDF · English</span>
+            <h3>Project Desk — Product Introduction</h3>
+            <p style="margin-top:6px;">7-page illustrated overview covering the six management perspectives, Web Edition PWA, and Enterprise Go self-hosted Docker deployment.</p>
+          </div>
+          <div>
+            <a href="https://widiru83.github.io/project-desk-web/pdk/Project_Desk_Product_Introduction.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open PDF</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="section-title">About Widiru Studio</h2>
+      <p class="section-sub">
+        Founded by <strong>Widi Raspito Utomo</strong>, drawing on 18+ years of experience in software delivery, PMO governance, Agile practices, digital transformation, and operational management.
       </p>
-
-      <div class="actions">
-        <a class="primary" href="#pengalaman">Kenali pengalaman saya</a>
-        <a href="/project-desk-web/" data-event="try_web_app" data-position="hero">Coba Project Desk gratis →</a>
+      <div class="principles">
+        <div class="principle-box">
+          <strong>Local-First &amp; Privacy-Respecting</strong>
+          <span>Your workspaces stay under your control—locally in your browser or on your own self-hosted infrastructure.</span>
+        </div>
+        <div class="principle-box">
+          <strong>Honest Status &amp; Verified Evidence</strong>
+          <span>Every edition displays its actual release stage clearly without inflated claims or hidden dependencies.</span>
+        </div>
+        <div class="principle-box">
+          <strong>Independent Craft</strong>
+          <span>Focused, zero-bloat tools designed for real day-to-day execution rather than attention capture.</span>
+        </div>
       </div>
-
-      <p class="intro">
-        Latar belakang teknis membantu saya memahami pekerjaan tim,
-        sementara pengalaman memimpin proyek mengajarkan kapan perlu
-        membahas detail dan kapan sebuah keputusan harus segera diambil.
-        Di sela pekerjaan, saya membangun aplikasi sendiri dan menulis
-        catatan dari lapangan.
+      <p class="disclaimer">
+        <strong>Independence Notice:</strong> Widiru Studio operates independently and is not affiliated with, sponsored by, or endorsed by any current or past employer, PMI, Scrum.org, or any third-party standards body.
       </p>
-    </section>
-
-    <section
-      class="section"
-      id="pengalaman"
-      aria-labelledby="judul-pengalaman"
-    >
-      <div>
-        <h2 id="judul-pengalaman">Pengalaman</h2>
-        <p class="section-note">
-          Dari memahami sistem di level kode hingga menyatukan kebutuhan
-          bisnis, tim, dan operasional.
-        </p>
-      </div>
-
-      <div>
-        <article class="entry current-role">
-          <span class="kind">Saat ini · Layanan publik nasional</span>
-          <h3>Senior Project Manager — SIPGN</h3>
-          <p>
-            Memimpin pengelolaan proyek SIPGN untuk mendukung program
-            Makan Bergizi Gratis. Mengarahkan prioritas pengembangan
-            dan pemeliharaan aplikasi, mengoordinasikan integrasi sistem
-            serta kesiapan infrastruktur, dan menyelaraskan pekerjaan tim
-            dengan kebutuhan pengguna. Fokus saya menjaga kejelasan
-            keputusan, kesiapan rilis, dan tindak lanjut kendala operasional.
-          </p>
-        </article>
-
-        <article class="entry">
-          <span class="kind">Perbankan &amp; teknologi enterprise</span>
-          <h3>Head of Project Management</h3>
-          <p>
-            Memimpin pengelolaan sejumlah proyek digital banking,
-            keamanan TI, dan integrasi sistem. Menyelaraskan prioritas,
-            kapasitas tim, risiko, serta ekspektasi pemangku kepentingan.
-            Cakupannya mencakup layanan transaksi digital, autentikasi
-            pengguna, dan penguatan keamanan infrastruktur perbankan.
-          </p>
-        </article>
-
-        <article class="entry">
-          <span class="kind">Layanan investasi digital</span>
-          <h3>Technical Project Manager &amp; Scrum Master</h3>
-          <p>
-            Mengelola perencanaan dan pelaksanaan pengembangan produk
-            digital, sekaligus mendampingi tim menjalankan Scrum.
-            Menjembatani kebutuhan bisnis dengan pekerjaan teknis,
-            membantu menyelesaikan hambatan, dan menjaga agar hasil
-            setiap iterasi bisa ditinjau bersama pengguna.
-          </p>
-        </article>
-
-        <article class="entry">
-          <span class="kind">Produk digital &amp; integrasi API</span>
-          <h3>Senior Product Manager</h3>
-          <p>
-            Mengelola kebutuhan produk dan implementasi API e-Meterai
-            untuk pengguna lintas sektor. Menerjemahkan kebutuhan pelanggan
-            menjadi prioritas teknis, mengoordinasikan tim dan mitra,
-            serta mengawal kesiapan integrasi hingga layanan digunakan.
-          </p>
-        </article>
-
-        <article class="entry">
-          <span class="kind">Proses bisnis &amp; keamanan perbankan</span>
-          <h3>Project Manager</h3>
-          <p>
-            Menangani pembaruan proses penagihan kredit perumahan dan
-            integrasinya dengan berbagai sistem pendukung. Dalam penugasan
-            lain, mengelola penerapan keamanan perangkat, perlindungan data,
-            dan peningkatan infrastruktur. Mengawal perubahan bersama tim
-            bisnis, teknis, serta operasional agar implementasinya siap
-            dijalankan.
-          </p>
-        </article>
-
-        <article class="entry">
-          <span class="kind">Logistik, telekomunikasi &amp; pengelolaan aset</span>
-          <h3>Project Manager &amp; Agile Project Manager</h3>
-          <p>
-            Memimpin pengembangan aplikasi operasional, layanan pelanggan,
-            dan pengelolaan aset. Mengatur lingkup, jadwal, biaya, serta
-            koordinasi tim dengan perhatian pada kebutuhan petugas di
-            lapangan, mulai dari kurir hingga tim pemeliharaan.
-          </p>
-        </article>
-
-        <article class="entry">
-          <span class="kind">Fondasi karier · Software engineering</span>
-          <h3>Programmer, Senior Programmer &amp; Technical Leader</h3>
-          <p>
-            Membangun dan memelihara aplikasi desktop, web, serta integrasi
-            layanan untuk kebutuhan keuangan, telekomunikasi, dan operasional.
-            Pengalaman menulis kode, menangani gangguan, dan mendampingi
-            rilis menjadi bekal saya dalam menilai estimasi serta memahami
-            konsekuensi keputusan teknis.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="fokus" aria-labelledby="judul-fokus">
-      <h2 id="judul-fokus">Cara saya bekerja</h2>
-
-      <div>
-        <article class="entry">
-          <h3>Mulai dari yang mengganjal</h3>
-          <p>
-            Kalau progres tertahan, saya biasanya bertanya, “Tim sedang
-            menunggu apa?” Kadang ada masalah teknis. Kadang keputusan
-            belum jelas atau dua pihak saling menunggu. Jawabannya
-            menentukan apa yang perlu dibereskan lebih dulu.
-          </p>
-        </article>
-
-        <article class="entry">
-          <h3>Pikirkan hari setelah rilis</h3>
-          <p>
-            Siapa yang menerima laporan kendala? Bagaimana pengguna
-            mendapat bantuan? Apa yang perlu dipantau oleh tim operasional?
-            Pertanyaan seperti ini saya bawa sejak perencanaan, supaya
-            layanan punya dukungan yang siap ketika mulai digunakan.
-          </p>
-        </article>
-
-        <article class="entry">
-          <h3>Beri tim ruang untuk mengambil keputusan</h3>
-          <p>
-            Saya berusaha memperjelas hasil yang dituju, batas kewenangan,
-            dan kapan tim perlu melibatkan saya. Dengan begitu, pekerjaan
-            bisa bergerak tanpa setiap keputusan harus kembali ke meja
-            manajer.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" id="karya" aria-labelledby="judul-karya">
-      <h2 id="judul-karya">Yang saya buat</h2>
-
-      <div class="works">
-        <article class="work">
-          <span class="kind">Desktop, Chrome Extension &amp; Web · Widiru Studio</span>
-          <h3 lang="en">Project Desk</h3>
-          <p>
-            Berangkat dari kebutuhan mengelola jadwal, risiko, dan biaya
-            proyek dalam satu tempat — 100% gratis dan full fitur tanpa versi
-            Pro/Premium. Project Desk menyimpan data secara lokal dengan SQLite
-            di Desktop (Windows, macOS, Linux) serta mendukung Google Drive
-            Auto-Backup, Restore lokal, dan Jira Cloud Auto-Sync.
-          </p>
-          <p>
-            <a data-event="desktop_page_click" href="https://widiru83.github.io/project-desk-/">Versi desktop →</a>
-            &nbsp;·&nbsp;
-            <a data-event="try_web_app" href="https://widiru83.github.io/project-desk-web/">Project Desk Web Edition →</a>
-            &nbsp;·&nbsp;
-            <a data-event="install_extension_click" href="https://chromewebstore.google.com/detail/fjcpjpepgojokomlmgfnakkgmkmibclp" target="_blank" rel="noopener">Chrome Extension →</a>
-          </p>
-        </article>
-
-        <article class="work">
-          <span class="kind">E-book · Kepemimpinan tim</span>
-          <h3 lang="en">The Delegation Playbook</h3>
-          <p>
-            Pekerjaan sudah dibagi, tapi kenapa semua keputusan masih
-            kembali ke meja kita? Buku ini membahas cara menyepakati
-            hasil, memberi ruang keputusan, dan memeriksa kualitas
-            tanpa harus ikut mengerjakan semuanya.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section" aria-labelledby="judul-bekal">
-      <h2 id="judul-bekal">Bekal kerja saya</h2>
-
-      <dl class="skills">
-        <div>
-          <dt>Sertifikasi</dt>
-          <dd>
-            Project Management Professional (PMP®) · Certified Scrum Master ·
-            Scrum Foundation Professional Certificate · Google Cybersecurity
-          </dd>
-        </div>
-
-        <div>
-          <dt>Pengelolaan proyek &amp; tim</dt>
-          <dd>
-            Tata kelola proyek · Pengelolaan risiko · Koordinasi lintas fungsi ·
-            SDLC · Agile &amp; Scrum
-          </dd>
-        </div>
-
-        <div>
-          <dt>Fondasi teknis</dt>
-          <dd>
-            Java · JavaScript · Android Native · Integrasi API ·
-            MySQL · PostgreSQL · Linux
-          </dd>
-        </div>
-
-        <div>
-          <dt>Pengembangan karya mandiri</dt>
-          <dd>
-            Aplikasi desktop · Electron · SQLite ·
-            Penulisan tentang proyek dan kepemimpinan
-          </dd>
-        </div>
-      </dl>
-    </section>
-
-    <section class="section" id="kontak" aria-labelledby="judul-kontak">
-      <h2 id="judul-kontak">Mari ngobrol</h2>
-
-      <div>
-        <p class="contact-copy">
-          Kalau ada kebutuhan memimpin proyek teknologi, menata cara kerja
-          tim, atau bertukar pengalaman tentang persoalan di lapangan,
-          sapa saya di LinkedIn. Masukan untuk Project Desk juga selalu
-          saya tunggu.
-        </p>
-
-        <nav class="social" aria-label="Profil Widi">
-          <a href="https://www.linkedin.com/in/widi-raspito-utomo-s-kom-pmp%C2%AE-8b479a31/">
-            LinkedIn
-          </a>
-          <a href="https://medium.com/@widi-raspito">Medium</a>
-          <a href="https://www.threads.com/@widiraspitoutomo">Threads</a>
-          <a href="https://github.com/widiru83">GitHub</a>
-        </nav>
-      </div>
     </section>
   </main>
 
-  <footer class="wrap footer-row">
-    <span>© 2026 Widi Raspito Utomo · Widiru Studio</span>
-    <a href="#atas">Kembali ke atas ↑</a>
+  <footer id="contact" class="ws-footer">
+    <div class="container ws-footer-inner">
+      <span>© 2026 Widiru Studio. All rights reserved.</span>
+      <div class="ws-footer-links">
+        <a href="https://widiru83.github.io/project-desk-web/landing.html">Project Desk</a>
+        <a href="https://widiru83.github.io/competency-desk/">Competency Desk</a>
+        <a href="#business-desk">Business Desk</a>
+        <a href="#publications">Publications</a>
+        <a href="https://widiru83.github.io/privacy.html">Privacy Policy</a>
+        <a href="mailto:widi.raspito@outlook.com">widi.raspito@outlook.com</a>
+      </div>
+    </div>
   </footer>
-
-  <script>
-    (() => {
-      const root = document.documentElement;
-      const picker = document.querySelector(".theme-picker");
-      const buttons = picker.querySelectorAll("[data-choice]");
-      const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
-
-      function updateButtons() {
-        const activeTheme =
-          root.dataset.theme || (systemTheme.matches ? "black" : "white");
-
-        for (const button of buttons) {
-          button.setAttribute(
-            "aria-pressed",
-            String(button.dataset.choice === activeTheme)
-          );
-        }
-      }
-
-      for (const button of buttons) {
-        button.addEventListener("click", () => {
-          const selectedTheme = button.dataset.choice;
-
-          root.dataset.theme = selectedTheme;
-          updateButtons();
-
-          try {
-            localStorage.setItem("widiru-theme", selectedTheme);
-          } catch {
-            // Tema tetap berlaku selama halaman ini terbuka.
-          }
-        });
-      }
-
-      window.addEventListener("storage", (event) => {
-        if (event.key !== "widiru-theme" && event.key !== null) {
-          return;
-        }
-
-        if (event.newValue === "black" || event.newValue === "white") {
-          root.dataset.theme = event.newValue;
-        } else {
-          delete root.dataset.theme;
-        }
-
-        updateButtons();
-      });
-
-      systemTheme.addEventListener("change", updateButtons);
-
-      updateButtons();
-      picker.hidden = false;
-    })();
-  </script>
-<script>
-document.addEventListener('click', e => {
-  const a = e.target.closest('a[data-event]');
-  if (a && typeof gtag === 'function') gtag('event', a.dataset.event, {placement: a.dataset.position || location.pathname});
-});
-</script>
 </body>
 </html>
