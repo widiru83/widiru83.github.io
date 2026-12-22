@@ -11,18 +11,7 @@
   <meta property="og:url" content="https://widiru83.github.io/profile.html" />
   <meta property="og:title" content="Widi Raspito Utomo, PMP® — Founder Profile | Widiru Studio" />
   <meta property="og:description" content="Dari menulis kode hingga memimpin proyek teknologi. Pengalaman lintas sektor sejak 2007, cara kerja, sertifikasi, dan tautan sosial media." />
-  <link rel="stylesheet" href="./assets/studio.css" />
-  <style>
-    .profile-hero { padding: 48px 0 32px; }
-    .profile-hero h1 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); font-weight: 800; line-height: 1.18; margin: 10px 0 12px; }
-    .profile-hero .lead { font-size: 16px; color: var(--text-muted); max-width: 760px; margin-bottom: 14px; }
-    .timeline { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .entry-kind { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--accent); }
-    .entry-current .entry-kind { color: var(--emerald); }
-    .skills-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .social-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-    @media (max-width: 768px) { .timeline, .skills-grid { grid-template-columns: 1fr; } }
-  </style>
+  <link rel="stylesheet" href="./assets/studio.css?v=20261222" />
 </head>
 <body>
   <div class="ws-topbar">
@@ -68,29 +57,34 @@
     </div>
   </header>
 
-  <main class="container">
+  <main>
     <section class="profile-hero">
-      <span class="pill pill-live">Widi Raspito Utomo · Senior Project Manager, PMP®</span>
-      <h1>Dari menulis kode hingga memimpin proyek teknologi.</h1>
-      <p class="lead">
-        Saya Widi. Sejak 2007, perjalanan karier saya bergerak dari pengembangan perangkat lunak ke kepemimpinan tim, manajemen produk, dan tata kelola proyek di sektor perbankan, layanan keuangan, telekomunikasi, logistik, hingga layanan publik berskala nasional.
-      </p>
-      <p class="lead">
-        Latar belakang teknis membantu saya memahami pekerjaan tim, sementara pengalaman memimpin proyek mengajarkan kapan perlu membahas detail dan kapan sebuah keputusan harus segera diambil. Di sela pekerjaan, saya membangun aplikasi mandiri di <strong>Widiru Studio</strong> dan menulis catatan dari lapangan.
-      </p>
-      <div class="social-row">
-        <a href="https://www.linkedin.com/in/widi-raspito-utomo-s-kom-pmp%C2%AE-8b479a31/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">LinkedIn</a>
-        <a href="https://medium.com/@widi-raspito" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Medium</a>
-        <a href="https://www.threads.com/@widiraspitoutomo" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Threads</a>
-        <a href="https://github.com/widiru83" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub</a>
-        <a href="mailto:widi.raspito@outlook.com" class="btn btn-outline btn-sm">Email</a>
+      <div class="container">
+        <span class="pill pill-live">Widi Raspito Utomo · Senior Project Manager, PMP®</span>
+        <h1>Dari menulis kode hingga memimpin proyek teknologi.</h1>
+        <p class="lead">
+          Saya Widi. Sejak 2007, perjalanan karier saya bergerak dari pengembangan perangkat lunak ke kepemimpinan tim, manajemen produk, dan tata kelola proyek di sektor perbankan, layanan keuangan, telekomunikasi, logistik, hingga layanan publik berskala nasional.
+        </p>
+        <p class="lead">
+          Latar belakang teknis membantu saya memahami pekerjaan tim, sementara pengalaman memimpin proyek mengajarkan kapan perlu membahas detail dan kapan sebuah keputusan harus segera diambil. Di sela pekerjaan, saya membangun aplikasi mandiri di <strong>Widiru Studio</strong> dan menulis catatan dari lapangan.
+        </p>
+        <div class="social-row">
+          <a href="https://www.linkedin.com/in/widi-raspito-utomo-s-kom-pmp%C2%AE-8b479a31/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">LinkedIn</a>
+          <a href="https://medium.com/@widi-raspito" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">Medium</a>
+          <a href="https://www.threads.com/@widiraspitoutomo" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">Threads</a>
+          <a href="https://github.com/widiru83" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm">GitHub</a>
+          <a href="mailto:widi.raspito@outlook.com" class="btn btn-outline-light btn-sm">Email</a>
+        </div>
       </div>
     </section>
 
-    <section id="pengalaman" class="section">
-      <h2 class="section-title">Pengalaman</h2>
-      <p class="section-sub">Dari memahami sistem di level kode hingga menyatukan kebutuhan bisnis, tim, dan operasional.</p>
-      <div class="timeline">
+    <section id="pengalaman" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Pengalaman</h2>
+          <p class="section-sub">Dari memahami sistem di level kode hingga menyatukan kebutuhan bisnis, tim, dan operasional.</p>
+        </div>
+        <div class="timeline">
         <article class="card entry-current">
           <span class="entry-kind">Layanan Publik Nasional</span>
           <h3>Senior Project Manager</h3>
@@ -132,12 +126,16 @@
           <h3>Programmer, Senior Programmer &amp; Technical Leader</h3>
           <p>Membangun dan memelihara aplikasi desktop, web, serta integrasi layanan untuk kebutuhan keuangan, telekomunikasi, dan operasional. Pengalaman menulis kode, menangani gangguan, dan mendampingi rilis menjadi bekal utama dalam menilai estimasi serta konsekuensi keputusan teknis.</p>
         </article>
+        </div>
       </div>
     </section>
 
     <section id="fokus" class="section">
-      <h2 class="section-title">Cara Saya Bekerja</h2>
-      <div class="grid-3">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Cara Saya Bekerja</h2>
+        </div>
+        <div class="grid-3">
         <article class="card">
           <h3>Mulai dari yang mengganjal</h3>
           <p>Kalau progres tertahan, saya selalu bertanya: “Tim sedang menunggu apa?” Jawabannya menentukan keputusan atau hambatan apa yang perlu dibereskan lebih dulu.</p>
@@ -150,12 +148,16 @@
           <h3>Beri tim ruang keputusan</h3>
           <p>Memperjelas hasil yang dituju dan batas kewenangan, sehingga pekerjaan bisa bergerak cepat tanpa setiap keputusan harus kembali ke meja manajer.</p>
         </article>
+        </div>
       </div>
     </section>
 
-    <section id="bekal" class="section">
-      <h2 class="section-title">Bekal Kerja &amp; Sertifikasi</h2>
-      <div class="skills-grid">
+    <section id="bekal" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Bekal Kerja &amp; Sertifikasi</h2>
+        </div>
+        <div class="skills-grid">
         <div class="card">
           <h3>Sertifikasi</h3>
           <p>Project Management Professional (PMP®) · Certified Scrum Master · Scrum Foundation Professional Certificate · Google Cybersecurity.</p>
@@ -176,22 +178,49 @@
           </div>
         </div>
       </div>
-      <p class="disclaimer">
-        <strong>Catatan Independensi:</strong> Seluruh profil, opini, dan karya mandiri di Widiru Studio bersifat independen serta tidak mewakili atau didukung oleh pemberi kerja maupun institusi tertentu.
-      </p>
+        <p class="disclaimer">
+          <strong>Catatan Independensi:</strong> Seluruh profil, opini, dan karya mandiri di Widiru Studio bersifat independen serta tidak mewakili atau didukung oleh pemberi kerja maupun institusi tertentu.
+        </p>
+      </div>
     </section>
   </main>
 
   <footer id="kontak" class="ws-footer">
-    <div class="container ws-footer-inner">
-      <span>© 2026 Widiru Studio · Widi Raspito Utomo, PMP®</span>
-      <div class="ws-footer-links">
-        <a href="https://widiru83.github.io/">Studio Hub</a>
-        <a href="https://www.linkedin.com/in/widi-raspito-utomo-s-kom-pmp%C2%AE-8b479a31/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="https://medium.com/@widi-raspito" target="_blank" rel="noopener noreferrer">Medium</a>
-        <a href="https://www.threads.com/@widiraspitoutomo" target="_blank" rel="noopener noreferrer">Threads</a>
-        <a href="https://github.com/widiru83" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://widiru83.github.io/privacy.html">Privacy Policy</a>
+    <div class="container">
+      <div class="ws-footer-grid">
+        <div>
+          <h4>Widiru Studio</h4>
+          <p style="color:#94a3b8;max-width:300px;">Independent software workbenches and practical guides for strategy, project delivery, and capability mastery.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="https://widiru83.github.io/project-desk-web/landing.html">Project Desk</a></li>
+            <li><a href="https://widiru83.github.io/competency-desk/">Competency Desk</a></li>
+            <li><a href="https://widiru83.github.io/#business-desk">Business Desk (Coming Soon)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="https://www.linkedin.com/in/widi-raspito-utomo-s-kom-pmp%C2%AE-8b479a31/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://medium.com/@widi-raspito" target="_blank" rel="noopener noreferrer">Medium</a></li>
+            <li><a href="https://www.threads.com/@widiraspitoutomo" target="_blank" rel="noopener noreferrer">Threads</a></li>
+            <li><a href="https://github.com/widiru83" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Studio &amp; Legal</h4>
+          <ul>
+            <li><a href="https://widiru83.github.io/">Studio Hub</a></li>
+            <li><a href="https://widiru83.github.io/privacy.html">Privacy Policy</a></li>
+            <li><a href="mailto:widi.raspito@outlook.com">widi.raspito@outlook.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ws-footer-bottom">
+        <span>© 2026 Widiru Studio · Widi Raspito Utomo, PMP®</span>
+        <span>Zero covert tracking · Rp0 mandatory OPEX</span>
       </div>
     </div>
   </footer>
