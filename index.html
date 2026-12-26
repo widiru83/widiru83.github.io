@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://widiru83.github.io/" />
   <meta property="og:title" content="Widiru Studio — Enterprise &amp; Local-First Management Software" />
   <meta property="og:description" content="Local-first, practical, zero-bloat tools for strategy, execution, and mastery: Project Desk, Competency Desk, and Business Desk." />
-  <link rel="stylesheet" href="./assets/studio.css?v=20261222" />
+  <link rel="stylesheet" href="./assets/studio.css?v=20261227" />
 </head>
 <body>
   <div class="ws-topbar">
@@ -62,25 +62,156 @@
 
   <main>
     <section class="hero-band">
-      <div class="container hero-grid">
-        <div>
-          <span class="hero-kicker">Widiru Studio · Independent Software &amp; Knowledge Suite</span>
-          <h1>Independent Software &amp; Knowledge Tools for Strategy, Execution, and Mastery.</h1>
-          <p>
-            Practical, local-first, zero-bloat workbenches built for professionals and enterprise teams—designed to help you plan clearly, build capability, and operate with full data ownership.
-          </p>
-          <div class="hero-cta">
-            <a href="#products" class="btn btn-primary">Explore Software Suite</a>
-            <a href="./profile.html" class="btn btn-outline-light">Founder Profile &amp; Experience</a>
+      <div class="container hero-slideshow" id="hero-slideshow" aria-roledescription="carousel" aria-label="Widiru Studio product showcase">
+        <div class="hero-slides">
+          <!-- Slide 1: Studio Overview -->
+          <div class="hero-grid hero-slide is-active" data-slide="0" role="group" aria-roledescription="slide" aria-label="1 of 6: Widiru Studio Overview">
+            <div>
+              <span class="hero-kicker">Widiru Studio · Independent Software &amp; Knowledge Suite</span>
+              <h1>Independent Software &amp; Knowledge Tools for Strategy, Execution, and Mastery.</h1>
+              <p>
+                Practical, local-first, zero-bloat workbenches built for professionals and enterprise teams—designed to help you plan clearly, build capability, and operate with full data ownership.
+              </p>
+              <div class="hero-cta">
+                <a href="#products" class="btn btn-primary">Explore Software Suite</a>
+                <a href="./profile.html" class="btn btn-outline-light">Founder Profile &amp; Experience</a>
+              </div>
+            </div>
+            <aside class="hero-panel" aria-label="Studio architecture highlights">
+              <div class="hero-panel-title">Architecture &amp; Delivery Standards</div>
+              <div class="hero-stat"><strong>Web Edition</strong><span>Offline PWA · IndexedDB · AES-256-GCM</span></div>
+              <div class="hero-stat"><strong>Enterprise Go</strong><span>Go 1.24 · PostgreSQL 17 · Docker Multi-Arch</span></div>
+              <div class="hero-stat"><strong>Competency Desk</strong><span>200 Learning Packs · Local-First PWA</span></div>
+              <div class="hero-stat"><strong>Publisher Cost</strong><span>Rp0 Mandatory OPEX · Zero Covert Telemetry</span></div>
+            </aside>
+          </div>
+
+          <!-- Slide 2: Project Desk -->
+          <div class="hero-grid hero-slide" data-slide="1" role="group" aria-roledescription="slide" aria-label="2 of 6: Project Desk">
+            <div>
+              <span class="hero-kicker">Product 01 · Project &amp; Portfolio Workbench</span>
+              <h1>Project Desk — One Core. Six Management Perspectives.</h1>
+              <p>
+                Unify Executive Strategy, PMO, Agile Scrum, Product, Operations, and Resource Capacity over a single canonical core—available as an Always Free offline PWA and self-hosted Enterprise Go edition.
+              </p>
+              <div class="hero-cta">
+                <a href="https://widiru83.github.io/project-desk-web/" class="btn btn-primary">Open Web App</a>
+                <a href="https://widiru83.github.io/project-desk-web/landing.html" class="btn btn-outline-light">Product Details</a>
+              </div>
+            </div>
+            <aside class="hero-panel" aria-label="Project Desk key features">
+              <div class="hero-panel-title">Project Desk · Key Capabilities</div>
+              <div class="hero-stat"><strong>6 Perspectives</strong><span>Executive · PMO · Agile · Product · Ops · Resource</span></div>
+              <div class="hero-stat"><strong>PMO &amp; Scheduling</strong><span>WBS · CPM Gantt · Baseline · S-Curve EVM</span></div>
+              <div class="hero-stat"><strong>Data Security</strong><span>Local IndexedDB · AES-256-GCM Encrypted Backup</span></div>
+              <div class="hero-stat"><strong>Self-Hosted Go</strong><span>PostgreSQL 17 · RBAC · Docker Compose</span></div>
+            </aside>
+          </div>
+
+          <!-- Slide 3: Competency Desk -->
+          <div class="hero-grid hero-slide" data-slide="2" role="group" aria-roledescription="slide" aria-label="3 of 6: Competency Desk">
+            <div>
+              <span class="hero-kicker">Product 02 · Learning &amp; Capability Platform</span>
+              <h1>Competency Desk — Learn. Practice. Master.</h1>
+              <p>
+                An offline-first learning and assessment workbench for professional certifications, academic growth, and cross-domain competency mastery—with zero subscriptions or cloud lock-in.
+              </p>
+              <div class="hero-cta">
+                <a href="https://widiru83.github.io/competency-desk/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Competency Desk</a>
+                <a href="https://widiru83.github.io/competency-desk/#/downloads" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">200 Learning Packs</a>
+              </div>
+            </div>
+            <aside class="hero-panel" aria-label="Competency Desk key features">
+              <div class="hero-panel-title">Competency Desk · Key Capabilities</div>
+              <div class="hero-stat"><strong>200+ Learning Packs</strong><span>Ready-to-Download Structured Study Modules</span></div>
+              <div class="hero-stat"><strong>Study &amp; Exam Mode</strong><span>Interactive Practice &amp; Personal Library</span></div>
+              <div class="hero-stat"><strong>Career Roadmap</strong><span>Foundation to Executive Competency Matrix</span></div>
+              <div class="hero-stat"><strong>Local-First PWA</strong><span>Works Offline · Full Learner Data Ownership</span></div>
+            </aside>
+          </div>
+
+          <!-- Slide 4: Business Desk -->
+          <div class="hero-grid hero-slide" data-slide="3" role="group" aria-roledescription="slide" aria-label="4 of 6: Business Desk">
+            <div>
+              <span class="hero-kicker">Product 03 · Operational Management Workbench</span>
+              <h1>Business Desk — Practical Business Operations.</h1>
+              <p>
+                A focused operational workbench designed for structured day-to-day business execution and management visibility—built with local-first clarity and zero-bloat ergonomics.
+              </p>
+              <div class="hero-cta">
+                <a href="https://widiru83.github.io/business-desk-web/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Business Desk</a>
+                <a href="mailto:widi.raspito@outlook.com?subject=Business%20Desk%20Inquiry" class="btn btn-outline-light">Studio Inquiry</a>
+              </div>
+            </div>
+            <aside class="hero-panel" aria-label="Business Desk key features">
+              <div class="hero-panel-title">Business Desk · Key Capabilities</div>
+              <div class="hero-stat"><strong>Ops Workflows</strong><span>Structured Day-to-Day Execution Tracking</span></div>
+              <div class="hero-stat"><strong>Clear Visibility</strong><span>Practical Management Views Without Bloat</span></div>
+              <div class="hero-stat"><strong>Data Ownership</strong><span>Local-First Storage · Zero Cloud Lock-In</span></div>
+              <div class="hero-stat"><strong>Instant Access</strong><span>Runs Directly in Browser as a Live PWA</span></div>
+            </aside>
+          </div>
+
+          <!-- Slide 5: National Go-Live: Vice Command -->
+          <div class="hero-grid hero-slide" data-slide="4" role="group" aria-roledescription="slide" aria-label="5 of 6: Vice Command">
+            <div>
+              <span class="hero-kicker">Product 04 · Leadership Simulation Game</span>
+              <h1>Vice Command — 30-Day National Crisis Simulation.</h1>
+              <p>
+                An interactive, zero-server crisis command simulation built for project leaders and engineering managers—featuring 15 multi-act scenarios, Root Cause Analysis, and delayed consequences.
+              </p>
+              <div class="hero-cta">
+                <a href="https://vice-command-golive-83.web.app" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Play Live on Firebase →</a>
+                <a href="https://github.com/widiru83/national-go-live-vice-command" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light">GitHub Repository</a>
+              </div>
+            </div>
+            <aside class="hero-panel" aria-label="Vice Command key features">
+              <div class="hero-panel-title">Vice Command · Key Capabilities</div>
+              <div class="hero-stat"><strong>3-Act Campaign</strong><span>15 Scenarios · Stabilization to National Peak</span></div>
+              <div class="hero-stat"><strong>Engineering Trade-Offs</strong><span>Root Cause Analysis &amp; Technical Debt Control</span></div>
+              <div class="hero-stat"><strong>Live Telemetry</strong><span>Real-Time SVG Dashboards &amp; Web Audio SFX</span></div>
+              <div class="hero-stat"><strong>Zero-Server App</strong><span>100% Static Offline-First Persistence</span></div>
+            </aside>
+          </div>
+
+          <!-- Slide 6: The Delegation Playbook -->
+          <div class="hero-grid hero-slide" data-slide="5" role="group" aria-roledescription="slide" aria-label="6 of 6: The Delegation Playbook">
+            <div>
+              <span class="hero-kicker">Publication · Practical Leadership E-Book</span>
+              <h1>The Delegation Playbook — From Conversation to Execution.</h1>
+              <p>
+                A 108-page practical delegation guide in Bahasa Indonesia for new managers and team leaders—paired with actionable scripts, authority levels, and decision frameworks.
+              </p>
+              <div class="hero-cta">
+                <a href="https://widirustudio.myscalev.com/p/e-book-the-delegation-playbook-pdf" class="btn btn-primary">Get E-Book · Rp 149.000</a>
+                <a href="#publications" class="btn btn-outline-light">View Publications</a>
+              </div>
+            </div>
+            <aside class="hero-panel" aria-label="The Delegation Playbook key features">
+              <div class="hero-panel-title">The Delegation Playbook · Inside the Book</div>
+              <div class="hero-stat"><strong>108 Pages</strong><span>9 Applied Chapters in Bahasa Indonesia</span></div>
+              <div class="hero-stat"><strong>5 Authority Levels</strong><span>Clear L1–L5 Delegation Mandates</span></div>
+              <div class="hero-stat"><strong>30 Scripts</strong><span>Ready-to-Use Manager Conversation Templates</span></div>
+              <div class="hero-stat"><strong>12 Decision Guides</strong><span>Situational Playbooks for Daily Follow-Through</span></div>
+            </aside>
           </div>
         </div>
-        <aside class="hero-panel" aria-label="Studio architecture highlights">
-          <div class="hero-panel-title">Architecture &amp; Delivery Standards</div>
-          <div class="hero-stat"><strong>Web Edition</strong><span>Offline PWA · IndexedDB · AES-256-GCM</span></div>
-          <div class="hero-stat"><strong>Enterprise Go</strong><span>Go 1.24 · PostgreSQL 17 · Docker Multi-Arch</span></div>
-          <div class="hero-stat"><strong>Competency Desk</strong><span>200 Learning Packs · Local-First PWA</span></div>
-          <div class="hero-stat"><strong>Publisher Cost</strong><span>Rp0 Mandatory OPEX · Zero Covert Telemetry</span></div>
-        </aside>
+
+        <div class="hero-controls">
+          <div class="hero-tabs" role="tablist" aria-label="Select product slide">
+            <button type="button" class="hero-tab is-active" role="tab" aria-selected="true" data-slide-to="0">Suite Overview</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide-to="1">Project Desk</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide-to="2">Competency Desk</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide-to="3">Business Desk</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide-to="4">Vice Command</button>
+            <button type="button" class="hero-tab" role="tab" aria-selected="false" data-slide-to="5">Delegation Playbook</button>
+          </div>
+          <div class="hero-arrows">
+            <span class="hero-counter" id="hero-counter">01 / 06</span>
+            <button type="button" class="hero-arrow" id="hero-prev" aria-label="Previous slide">&#8592;</button>
+            <button type="button" class="hero-arrow" id="hero-next" aria-label="Next slide">&#8594;</button>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -273,5 +404,82 @@
       </div>
     </div>
   </footer>
+  <script>
+    (function () {
+      var root = document.getElementById('hero-slideshow');
+      if (!root) return;
+      var slides = Array.prototype.slice.call(root.querySelectorAll('.hero-slide'));
+      var tabs = Array.prototype.slice.call(root.querySelectorAll('.hero-tab'));
+      var prevBtn = document.getElementById('hero-prev');
+      var nextBtn = document.getElementById('hero-next');
+      var counter = document.getElementById('hero-counter');
+      var current = 0;
+      var timer = null;
+      var total = slides.length;
+
+      function show(index) {
+        current = (index + total) % total;
+        slides.forEach(function (el, i) {
+          el.classList.toggle('is-active', i === current);
+        });
+        tabs.forEach(function (tab, i) {
+          var active = i === current;
+          tab.classList.toggle('is-active', active);
+          tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        if (counter) {
+          counter.textContent = (current + 1 < 10 ? '0' : '') + (current + 1) + ' / ' + (total < 10 ? '0' : '') + total;
+        }
+      }
+
+      function startAuto() {
+        stopAuto();
+        timer = window.setInterval(function () {
+          show(current + 1);
+        }, 6500);
+      }
+
+      function stopAuto() {
+        if (timer) {
+          window.clearInterval(timer);
+          timer = null;
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          var idx = parseInt(tab.getAttribute('data-slide-to'), 10);
+          if (!isNaN(idx)) {
+            show(idx);
+            startAuto();
+          }
+        });
+      });
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          show(current - 1);
+          startAuto();
+        });
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          show(current + 1);
+          startAuto();
+        });
+      }
+
+      root.addEventListener('mouseenter', stopAuto);
+      root.addEventListener('mouseleave', startAuto);
+      root.addEventListener('focusin', stopAuto);
+      root.addEventListener('focusout', startAuto);
+      root.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') { show(current - 1); startAuto(); }
+        if (e.key === 'ArrowRight') { show(current + 1); startAuto(); }
+      });
+
+      startAuto();
+    })();
+  </script>
 </body>
 </html>
