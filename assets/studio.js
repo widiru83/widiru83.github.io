@@ -1,4 +1,21 @@
 (function () {
+  var ALLOWED_HOSTS = { 'widiru83.github.io': true };
+  var isEmbedded = false;
+  try {
+    isEmbedded = window.self !== window.top;
+  } catch (e) {
+    isEmbedded = true;
+  }
+  if (isEmbedded || window.location.protocol === 'file:' || !ALLOWED_HOSTS[window.location.hostname]) {
+    document.body.innerHTML =
+      '<div style="font-family:system-ui,sans-serif;max-width:520px;margin:80px auto;padding:24px;border:1px solid #cbd5e1;border-radius:10px;background:#fff;color:#0f172a;">' +
+      '<h2 style="margin:0 0 10px;font-size:20px;">Unauthorized Mirror / Framing Blocked</h2>' +
+      '<p style="margin:0 0 16px;color:#475569;font-size:14px;line-height:1.5;">Widiru Studio Hub is only authorized to run from its official origin.</p>' +
+      '<a href="https://widiru83.github.io/" style="color:#0066cc;font-weight:700;text-decoration:none;">Open Official Widiru Studio Hub →</a>' +
+      '</div>';
+    return;
+  }
+
   var root = document.getElementById('hero-slideshow');
   if (!root) return;
   var slides = Array.prototype.slice.call(root.querySelectorAll('.hero-slide'));
