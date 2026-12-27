@@ -3,6 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="noai, noimageai" />
   <title>Widiru Studio — Enterprise &amp; Local-First Management Software</title>
   <meta name="description" content="Independent software and knowledge tools for strategy, execution, and mastery: Project Desk, Competency Desk, Business Desk, and practical publications by Widiru Studio." />
   <link rel="canonical" href="https://widiru83.github.io/" />
@@ -404,82 +408,6 @@
       </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var root = document.getElementById('hero-slideshow');
-      if (!root) return;
-      var slides = Array.prototype.slice.call(root.querySelectorAll('.hero-slide'));
-      var tabs = Array.prototype.slice.call(root.querySelectorAll('.hero-tab'));
-      var prevBtn = document.getElementById('hero-prev');
-      var nextBtn = document.getElementById('hero-next');
-      var counter = document.getElementById('hero-counter');
-      var current = 0;
-      var timer = null;
-      var total = slides.length;
-
-      function show(index) {
-        current = (index + total) % total;
-        slides.forEach(function (el, i) {
-          el.classList.toggle('is-active', i === current);
-        });
-        tabs.forEach(function (tab, i) {
-          var active = i === current;
-          tab.classList.toggle('is-active', active);
-          tab.setAttribute('aria-selected', active ? 'true' : 'false');
-        });
-        if (counter) {
-          counter.textContent = (current + 1 < 10 ? '0' : '') + (current + 1) + ' / ' + (total < 10 ? '0' : '') + total;
-        }
-      }
-
-      function startAuto() {
-        stopAuto();
-        timer = window.setInterval(function () {
-          show(current + 1);
-        }, 6500);
-      }
-
-      function stopAuto() {
-        if (timer) {
-          window.clearInterval(timer);
-          timer = null;
-        }
-      }
-
-      tabs.forEach(function (tab) {
-        tab.addEventListener('click', function () {
-          var idx = parseInt(tab.getAttribute('data-slide-to'), 10);
-          if (!isNaN(idx)) {
-            show(idx);
-            startAuto();
-          }
-        });
-      });
-
-      if (prevBtn) {
-        prevBtn.addEventListener('click', function () {
-          show(current - 1);
-          startAuto();
-        });
-      }
-      if (nextBtn) {
-        nextBtn.addEventListener('click', function () {
-          show(current + 1);
-          startAuto();
-        });
-      }
-
-      root.addEventListener('mouseenter', stopAuto);
-      root.addEventListener('mouseleave', startAuto);
-      root.addEventListener('focusin', stopAuto);
-      root.addEventListener('focusout', startAuto);
-      root.addEventListener('keydown', function (e) {
-        if (e.key === 'ArrowLeft') { show(current - 1); startAuto(); }
-        if (e.key === 'ArrowRight') { show(current + 1); startAuto(); }
-      });
-
-      startAuto();
-    })();
-  </script>
+  <script src="./assets/studio.js?v=20261227" defer></script>
 </body>
 </html>
