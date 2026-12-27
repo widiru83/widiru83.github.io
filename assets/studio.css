@@ -309,8 +309,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 .badge-chip {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 6px 11px;
+  gap: 9px;
+  padding: 7px 13px;
   border-radius: 999px;
   background: #f8fafc;
   border: 1px solid var(--border-strong);
@@ -320,8 +320,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   line-height: 1.2;
 }
 .badge-chip svg {
-  width: 16px;
-  height: 16px;
+  width: 24px;
+  height: 24px;
   flex-shrink: 0;
 }
 .badge-chip .badge-sub {
