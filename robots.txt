@@ -41,4 +41,4 @@ Disallow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://widiru83.github.io/sitemap.xml
+Sitemap: https://widirustudio.com/sitemap.xml

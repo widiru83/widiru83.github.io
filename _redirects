@@ -1,0 +1,3 @@
+/project-desk-web/* https://project.widirustudio.com/:splat 301
+/business-desk-web/* https://business.widirustudio.com/:splat 301
+/competency-desk/* https://competency.widirustudio.com/:splat 301
