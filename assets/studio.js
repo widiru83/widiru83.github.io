@@ -1,16 +1,9 @@
 (function () {
   var ALLOWED_HOSTS = {
     'widirustudio.com': true,
-    'www.widirustudio.com': true
+    'www.widirustudio.com': true,
+    'widiru83.github.io': true
   };
-  if (window.location.hostname === 'widiru83.github.io') {
-    window.location.replace(
-      'https://widirustudio.com' +
-        window.location.pathname +
-        window.location.search +
-        window.location.hash
-    );
-  }
   var isEmbedded = false;
   try {
     isEmbedded = window.self !== window.top;
